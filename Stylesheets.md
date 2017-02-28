@@ -1,5 +1,6 @@
 ## Stylesheets
 Radix is made to use 2 different stylesheet types:
+
 1. CSS
 2. SCSS
 
