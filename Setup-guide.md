@@ -1,5 +1,3 @@
-# Simple setup guide
-
 ## Introduction
 This is a simple setup guide for RADIX 2.0.0rc.1. Radix is not finished but fully functional for web development. This guide will describe how to setup a hello world and cover some of the many principles that make up Radix.
 
