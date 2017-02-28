@@ -14,3 +14,7 @@ They are transpiled to **css** in the **assets/stylesheets** output subdirectory
 ```
 http://localhost:8080/assets/stylesheets/example.main.css
 ```
+
+> Scss has loads of benefits like variables, mixins and inherritance you can read up on it [here](http://sass-lang.com/guide)
+
+> Sass support will be added soon
